@@ -132,7 +132,7 @@ Replace `5` with the actual LCD2USB process number.
 
 ## Startup retry and GIVEUP
 
-POC4 AUTOCONNECT addresses delayed USB enumeration during cold boot, particularly with USB hubs. CONFIG makes an immediate connection attempt, then retries clean failures approximately every two seconds using a native timer wait.
+LCD2USB addresses delayed USB enumeration during cold boot, particularly with USB hubs. CONFIG makes an immediate connection attempt, then retries clean failures approximately every two seconds using a native timer wait.
 
 | Setting | Behavior |
 | --- | --- |
