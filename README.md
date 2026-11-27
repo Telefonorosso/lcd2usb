@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="cover.jpg" alt="nostro figlio">
+</p>
+
 # LCD2USB - AI CODED
 
 Native LCD2USB support for AmigaOS 3.x and the Poseidon USB stack (68k).
