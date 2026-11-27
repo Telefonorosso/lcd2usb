@@ -6,7 +6,7 @@
 
 Native LCD2USB support for AmigaOS 3.x and the Poseidon USB stack (68k).
 
-LCD2USB-Amiga controls HD44780-compatible character displays equipped with an LCD2USB USB interface. Use it as a command-line utility, or as a lightweight background display manager that periodically executes ordinary AmigaDOS commands and displays their output.
+LCD2USB-Amiga controls HD44780-compatible character displays equipped with an LCD2USB interface. Use it as a command-line utility or as a lightweight background display manager that periodically executes ordinary AmigaDOS commands and displays their output.
 
 ## Requirements
 
